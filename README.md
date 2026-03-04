@@ -32,8 +32,8 @@ If you’re new here, this is the fastest way to understand my work:
 | Project                                       | What It Does                                                                                     | Status                | For Whom                                         | Repository     |
 | --------------------------------------------- | ------------------------------------------------------------------------------------------------ | --------------------- | ------------------------------------------------ | -------------- |
 | **MCP Security Scanner**                      | Scans MCP / AI-integrated systems for security misconfigurations and LLM-related vulnerabilities | 🚧 Almost finished    | AppSec engineers, security researchers, AI teams | [Link to repo](https://github.com/security-tools-monkey/cebus-mcp-scanner) |
-| **PortSwigger Labs Write-Ups**                | Deep technical walkthroughs from Web Security Academy with offensive + defender analysis         | 🔬 Active development | Pentesters, AppSec engineers                     | [Link to org](https://github.com/lvoff-portswigger-writeups/PortSwigger_Web_Academy_labs) |
-| **Configurable Vulnerable Web Apps Platform** | Fully controllable intentionally vulnerable apps to simulate real exploitation scenarios         | 🔬 Active development | Pentesters, trainers, researchers                | [Link to org](https://github.com/lvoff-appsec-playground/lab-cors) |
+| **PortSwigger Labs Write-Ups**                | Deep technical walkthroughs from Web Security Academy with offensive + defender analysis         | 🔬 Active development | Pentesters, AppSec engineers                     | [Link to repo](https://github.com/lvoff-portswigger-writeups/PortSwigger_Web_Academy_labs) |
+| **Configurable Vulnerable Web Apps Platform** | Fully controllable intentionally vulnerable apps to simulate real exploitation scenarios         | 🔬 Active development | Pentesters, trainers, researchers                | [Link to repo](https://github.com/lvoff-appsec-playground/lab-cors) |
 | **AI-Driven Threat Modeling Tool**            | Converts architecture diagrams into structured threat models using deterministic + AI layers     | 🧠 Design phase       | Security architects, AppSec, platform teams      | Not yet |
 
 ---
@@ -77,7 +77,7 @@ I publish:
 ## Connect
 
 * GitHub: [https://github.com/alvoff](https://github.com/alvoff)
-* LinkedIn: [https://www.linkedin.com/in/artem-lvov-a83109184/]
+* LinkedIn: https://www.linkedin.com/in/artem-lvov-a83109184/
 
 ---
 
